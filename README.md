@@ -14,10 +14,6 @@
 <a href="https://www.linkedin.com/in/aadityavivekanandrai/">LINKEDIN</a>
 </p>
 
-<br><br>
-
-<h3>anything more exciting in life than seeking answers?</h3>
-
 <br>
 
 </div>
